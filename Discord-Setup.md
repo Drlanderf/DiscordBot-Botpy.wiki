@@ -1,15 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>🔧 Discord Setup</span></h1><p><span>This guide explains how to create and configure your Discord application, invite the bot to your server and grant the permissions required by </span><strong><span>DiscordBot-Botpy</span></strong><span>.</span></p><p><span>Follow the steps below to ensure that all bot features work correctly.</span></p><div><hr></div><h2><span>1. Create a Discord Application</span></h2><p><span>Before installing the bot, you need to create a Discord application through the Discord Developer Portal.</span></p><ol start="1"><li><p><span>Open the </span><a href="https://discord.com/developers/applications"><span>Discord Developer Portal</span></a><span>.</span></p></li><li><p><span>Click </span><strong><span>New Application</span></strong><span>.</span></p></li><li><p><span>Choose a name for your application.</span></p></li><li><p><span>Accept the Developer Terms of Service and Developer Policy.</span></p></li><li><p><span>Click </span><strong><span>Create</span></strong><span>.</span></p></li></ol><p><span>Once created, you will be redirected to your application's configuration page.</span></p><h3><span>Create the Bot Account</span></h3><ol start="1"><li><p><span>Navigate to the </span><strong><span>Bot</span></strong><span> section in the left sidebar.</span></p></li><li><p><span>Click </span><strong><span>Reset Token</span></strong><span> or </span><strong><span>View Token</span></strong><span> to generate your bot token.</span></p></li><li><p><span>Copy the token and store it securely.</span></p></li></ol><blockquote><p><strong><span>Important:</span></strong><span> Your bot token is a secret credential. Never share it, publish it on GitHub or include it directly in your source code.</span></p></blockquote><p><span>Add the token to your </span><code><span>.env</span></code><span> file:</span></p><pre><code><span>DISCORD_TOKEN=your_discord_bot_token</span></code></pre><div><hr></div><h2><span>2. Configure Gateway Intents</span></h2><p><span>Gateway Intents determine which Discord events and information your bot can receive.</span></p><p><span>Navigate to </span><strong><span>Bot → Privileged Gateway Intents</span></strong><span> in the Developer Portal.</span></p><p><span>Enable all three privileged intents:</span></p>
-Intent | Required | Purpose
--- | -- | --
-Presence Intent | ✅ | Allows access to member presence and activity information.
-Server Members Intent | ✅ | Required for member join/leave events and member-related information.
-Message Content Intent | ✅ | Allows the bot to access message content where required.
-
-<div><hr></div><h2><span>📚 Related Documentation</span></h2><ul><li><p><span>[[Home]] — Project overview.</span></p></li><li><p><span>[[Installation]] — Install and deploy the bot.</span></p></li><li><p><span>[[Configuration]] — Configure channels, roles and integrations.</span></p></li><li><p><span>[[Commands]] — Discover available commands.</span></p></li></ul><div><hr></div><p><span>&lt;sub&gt;</span><span>DiscordBot-Botpy · Discord Setup Guide</span><span>&lt;/sub&gt;</span></p></body></html><!--EndFragment-->
-</body>
-</html># 🔧 Discord Setup
+# 🔧 Discord Setup
 
 This guide explains how to create and configure your Discord application, invite the bot to your server and grant the permissions required by **DiscordBot-Botpy**.
 
@@ -21,7 +10,7 @@ Follow the steps below to ensure that all bot features work correctly.
 
 Before installing the bot, you need to create a Discord application through the Discord Developer Portal.
 
-1. Open the [[Discord Developer Portal](https://discord.com/developers/applications)](https://discord.com/developers/applications).
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
 2. Click **New Application**.
 3. Choose a name for your application.
 4. Accept the Developer Terms of Service and Developer Policy.
